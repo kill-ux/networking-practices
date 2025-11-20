@@ -35,7 +35,6 @@ By the end of the 5-week program I achieved all required and most bonus objectiv
 | Join ≥3 developer communities & engage      | Done     | `community-participation/`   |
 | Peer endorsements & recommendations         | Done     | Mutual LinkedIn recommendations |
 | Campus/external networking events (optional)| Done     | `events/` (photos + certificates) |
-| Recruiter interactions & professional connections | Done | `market-engagement/`         |
 
 ---
 
